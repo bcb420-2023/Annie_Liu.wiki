@@ -1,0 +1,1 @@
+This is where you'll find my course journal 
