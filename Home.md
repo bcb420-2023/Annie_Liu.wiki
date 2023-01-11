@@ -7,6 +7,7 @@ Hi there, thanks for stopping by 👋🏼
 
 # Course Work
 ## Course Journal
+[JE1.1: Course Set Up](https://github.com/bcb420-2023/Annie_Liu/wiki/JE1.1:-Course-Set-Up)
 ## Assignments 
 
 
