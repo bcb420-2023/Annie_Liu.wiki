@@ -10,6 +10,8 @@ Hi there, thanks for stopping by 👋🏼
 [JE1.1: Course Set Up](https://github.com/bcb420-2023/Annie_Liu/wiki/JE1.1:-Course-Set-Up)
 
 [JE1.2: Plagiarism](https://github.com/bcb420-2023/Annie_Liu/wiki/JE1.2:-Plagiarism)
+
+[JE2.1: Docker homewor](https://github.com/bcb420-2023/Annie_Liu/wiki/JE2.1-Using-Docker)
 ## Assignments 
 
 
