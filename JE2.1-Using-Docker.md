@@ -1,9 +1,9 @@
 # Objective 
 * Create Docker image built from course base docker image 
 
-Started: January. 18, 2023  
+Started: January 18, 2023  
 
-Finished:
+Finished: January 19, 2023
 
 Time Estimated: 1
 
