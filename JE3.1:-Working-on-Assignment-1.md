@@ -21,7 +21,10 @@ docker run -e PASSWORD=changeit --rm \
 # Procedure
 1. Downloaded the GEOmetadb.sqlite on the R server that's running on docker 
 2. Played around with the GEO tools 
-3. Picked the dataset GSE146532
+3. Picked the dataset GSE75011
+4. Cleaned the dataset by filtering using the cpm function from edgeR
+5. Plotted the resulting data with boxplots and a density graph 
+ 
 # Results 
 # Conclusion
 # References
