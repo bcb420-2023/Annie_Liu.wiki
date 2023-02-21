@@ -13,6 +13,6 @@ Hi there, thanks for stopping by 👋🏼
 
 [JE2.1: Docker homework](https://github.com/bcb420-2023/Annie_Liu/wiki/JE2.1-Using-Docker)
 ## Assignments 
-[JE3.1: Working on my Assignment](https://github.com/bcb420-2023/Annie_Liu/wiki/JE3.1:-Working-on-Assignment-1)
+[JE3.1: Working on my Assignment 1](https://github.com/bcb420-2023/Annie_Liu/wiki/JE3.1:-Working-on-Assignment-1)
 
 
