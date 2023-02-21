@@ -29,9 +29,19 @@ docker run -e PASSWORD=changeit --rm \
 7. Calculated dispersion only on the testing conditions 
 8. Due to the fact that this dataset contained gene names, the package HGNChelper was used to map gene names to HGNC gene names. This column was added to the data.
 9. Using the HGNC, AnnotationDbi and org.HS.eg.db were used to retrieve Ensembl IDs based on HGNC symbols
+10. A final table of normalized counts to HUGO symbols and Ensembl was created 
  
 # Results 
+
+Ran 
+`docker run --rm -it -v /Users/annie/Documents/2022\ -\ 2023\ Fall\ Winter/BCB420/Annie_Liu/A1:/home/rstudio/projects  --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A1.Rmd',output_file='/home/rstudio/projects/A1.html')" > processing_output_filename
+` to make sure that the notebook could compile.
+
+The final table of normalized counts had 12973 entries with 12161 entries that had both HUGO smybols and Ensembl IDs.
+ 
 # Conclusion
+When it comes to analyzing datasets, it seems that I really benefit from spending a lot of careful time with them. In the future, I will allocate even more time to really work on these assignments.
+
 # References
 Conversion of gene name to ensembl ID. (n.d.). Biostars.org. Retrieved February 20, 2023, from https://www.biostars.org/p/430015/
 
