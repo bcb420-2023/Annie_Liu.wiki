@@ -33,3 +33,13 @@ docker run -e PASSWORD=changeit --rm \
 # Results 
 # Conclusion
 # References
+Conversion of gene name to ensembl ID. (n.d.). Biostars.org. Retrieved February 20, 2023, from https://www.biostars.org/p/430015/
+
+Isserlin, R. (2023). Lecture 4 - Data Exploration and Normalization. Quercus.
+https://q.utoronto.ca/courses/294979/files/24035536?module_item_id=4287827
+
+Isserlin, R. (2023). Lecture 5 - Data Exploration and Identifier Mapping. 
+Quercus.
+https://q.utoronto.ca/courses/294979/files/24035540?module_item_id=4287835
+
+Seumois, G., Zapardiel-Gonzalo, J., White, B., Singh, D., Schulten, V., Dillon, M., Hinz, D., Broide, D. H., Sette, A., Peters, B., & Vijayanand, P. (2016). Transcriptional Profiling of Th2 Cells Identifies Pathogenic Features Associated with Asthma. Journal of immunology (Baltimore, Md. : 1950), 197(2), 655–664. https://doi.org/10.4049/jimmunol.1600397
