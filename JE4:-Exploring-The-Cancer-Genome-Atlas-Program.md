@@ -3,7 +3,7 @@
 
 Started: Feb 25, 2023  
 
-Finished:
+Finished: Feb 25, 2023  
 
 Time Estimated: 2 hours
 
