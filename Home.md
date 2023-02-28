@@ -12,6 +12,8 @@ Hi there, thanks for stopping by 👋🏼
 [JE1.2: Plagiarism](https://github.com/bcb420-2023/Annie_Liu/wiki/JE1.2:-Plagiarism)
 
 [JE2.1: Docker homework](https://github.com/bcb420-2023/Annie_Liu/wiki/JE2.1-Using-Docker)
+
+[JE4.1: The Cancer Genome Atlas](https://github.com/bcb420-2023/Annie_Liu/wiki/JE4:-Exploring-The-Cancer-Genome-Atlas-Program)
 ## Assignments 
 [JE3.1: Working on my Assignment 1](https://github.com/bcb420-2023/Annie_Liu/wiki/JE3.1:-Working-on-Assignment-1)
 
