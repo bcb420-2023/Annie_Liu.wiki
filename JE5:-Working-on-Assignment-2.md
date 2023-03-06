@@ -12,7 +12,7 @@ Time Spent:
 # Procedure
 Ran the docker code
 `docker run -e PASSWORD=changeit --rm \
-  -v /Users/annie/Documents/2022\ -\ 2023\ Fall\ Winter/BCB420/Annie_Liu/A2:/home/rstudio/projects \
+  -v /Users/annie/Documents/2022\ -\ 2023\ Fall\ Winter/BCB420/Annie_Liu:/home/rstudio/projects \
   -p 8787:8787 \
   risserlin/bcb420-base-image:latest`
 
