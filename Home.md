@@ -14,6 +14,9 @@ Hi there, thanks for stopping by 👋🏼
 [JE2.1: Docker homework](https://github.com/bcb420-2023/Annie_Liu/wiki/JE2.1-Using-Docker)
 
 [JE4.1: The Cancer Genome Atlas](https://github.com/bcb420-2023/Annie_Liu/wiki/JE4:-Exploring-The-Cancer-Genome-Atlas-Program)
+
+[JE6: G-profiler HOMEWORK](https://github.com/bcb420-2023/Annie_Liu/wiki/JE6:-G:Profiler-Homework)
+
 ## Assignments 
 [JE3.1: Working on my Assignment 1](https://github.com/bcb420-2023/Annie_Liu/wiki/JE3.1:-Working-on-Assignment-1)
 
