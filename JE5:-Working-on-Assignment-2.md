@@ -16,6 +16,9 @@ Ran the docker code
   -p 8787:8787 \
   risserlin/bcb420-base-image:latest`
 
+1. Exported my table from the previous assignment as a txt file 
+2. Added an introduction to the dataset that I cleaned in the previous assignment 
+
 # Results 
 # Conclusion
 # References
