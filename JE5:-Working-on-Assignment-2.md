@@ -18,6 +18,7 @@ Ran the docker code
 
 1. Exported my table from the previous assignment as a txt file 
 2. Added an introduction to the dataset that I cleaned in the previous assignment 
+3. Used circlize and ComplexHeatMap to create a heatmap and used edgeR to create a MDS plot 
 
 # Results 
 # Conclusion
