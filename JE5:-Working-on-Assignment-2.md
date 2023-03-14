@@ -104,7 +104,7 @@ involved in immune responses; however, there does not appear to be a publication
 Ran the following to check compilation:
 
 ```
-docker run --rm -it -v /Users/annie/Documents/2022\ -\ 2023\ Fall\ Winter/BCB420/Annie_Liu/A2:/home/rstudio/projects  --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/21.Rmd',output_file='/home/rstudio/projects/A2.html')" > processing_output_filename 
+docker run --rm -it -v /Users/annie/Documents/2022\ -\ 2023\ Fall\ Winter/BCB420/Annie_Liu/A2:/home/rstudio/projects  --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A2_Annie_Liu.Rmd',output_file='/home/rstudio/projects/A2_Annie_Liu.html')" > processing_output_filename 
 ```
 # References
 
