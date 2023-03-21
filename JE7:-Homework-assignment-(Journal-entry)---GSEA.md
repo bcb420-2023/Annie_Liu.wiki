@@ -3,15 +3,15 @@
 
 Started: Mar 20, 2023 
 
-Finished:
+Finished: Mar 21, 2023
 
-Time Estimated: 
+Time Estimated: 2 hours
 
-Time Spent: 
+Time Spent: 1.5 hours
 
 # Procedure
 From the assignment page 
-Practice using GSEA
+Practice using GSEA: https://q.utoronto.ca/courses/294979/assignments/990549?module_item_id=4287880
 
 
 Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes(mesenchymal genes have positive scores, immunoreactive have negative scores). perform a GSEA preranked analysis using the following parameters:
@@ -29,7 +29,57 @@ What is its pvalue, ES, NES and FDR associated with it.
 How many genes in its leading edge?
 What is the top gene associated with this geneset.
 
+1. Downloaded the GSEA Java GUI
+2. Downloaded MesenvsImmuno_RNASeq_ranks from GitHub
+3. Downloaded http://download.baderlab.org/EM_Genesets/March_01_2021/ by R code example converd in Lecture 10
+4. Loaded data and inputted parameters as denoted on the Assignment page
+5. Ran GSEA Preranked with the inputted parameters
+
+
 # Results 
+
+1. Explain the reasons for using each of the above parameters.
+2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+
+## Mesenchymal
+
+Top geneset: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+
+**What is its pvalue, ES, NES and FDR associated with it.**
+
+Nominal pvalue: 0.0
+ES: 0.8635254
+NES: 2.5625694
+FDR: 0.0
+
+**How many genes in its leading edge?**
+
+145 genes.
+
+
+**What is the top gene associated with this geneset.**
+
+The top gene is FBN1.
+
+## Immunoreactive
+
+Top geneset: HALLMARK_INTERFERON_ALPHA_RESPONSE
+
+**What is its pvalue, ES, NES and FDR associated with it.**
+
+Nominal pvalue: 0.0
+ES: -0.85694104
+NES: -2.8964732
+FDR: 0.0
+
+
+**How many genes in its leading edge?**
+
+79 genes.
+
+**What is the top gene associated with this geneset.**
+
+The top gene is PROCR.
 
 
 # Conclusion
