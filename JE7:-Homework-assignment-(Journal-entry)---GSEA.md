@@ -16,11 +16,11 @@ Practice using GSEA: https://q.utoronto.ca/courses/294979/assignments/990549?mod
 
 Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes(mesenchymal genes have positive scores, immunoreactive have negative scores). perform a GSEA preranked analysis using the following parameters:
 
-[mesenchymal vs immuno rank fileLinks to an external site.](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
-genesets from the [baderlab genesetLinks to an external site.](http://download.baderlab.org/EM_Genesets/) collection from March 1, 2021 containing GO biological process, no IEA and pathways.
-maximum geneset size of 200
-minimum geneset size of 15
-gene set permutation
+* [mesenchymal vs immuno rank fileLinks to an external site.](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
+* genesets from the [baderlab genesetLinks to an external site.](http://download.baderlab.org/EM_Genesets/) collection from March 1, 2021 containing GO biological process, no IEA and pathways.
+* maximum geneset size of 200
+* minimum geneset size of 15
+* gene set permutation
 and answer the following questions in your journal:
 
 Explain the reasons for using each of the above parameters.
@@ -31,7 +31,7 @@ What is the top gene associated with this geneset.
 
 1. Downloaded the GSEA Java GUI
 2. Downloaded MesenvsImmuno_RNASeq_ranks from GitHub
-3. Downloaded http://download.baderlab.org/EM_Genesets/March_01_2021/ by R code example converd in Lecture 10
+3. Downloaded http://download.baderlab.org/EM_Genesets/March_01_2021/ by R code example covered in Lecture 10
 4. Loaded data and inputted parameters as denoted on the Assignment page
 5. Ran GSEA Preranked with the inputted parameters
 
@@ -39,6 +39,13 @@ What is the top gene associated with this geneset.
 # Results 
 
 1. Explain the reasons for using each of the above parameters.
+
+mesenchymal vs immuno rank is the actual ranked list of gene expressions we're trying to analyze.
+The Bader genesets are regularly updated which is why they're used in this instance. The gene set permutations are the number of randomizations we want the program to perform.
+
+The maximum and minimum geneset size controls the number of genesets we get back in our results. It's better to set the maximum sets at a smaller starting number, otherwise, we might get back a bunch of genesets that don't really have any significance.
+
+
 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
 
 ## Mesenchymal
@@ -83,4 +90,10 @@ The top gene is PROCR.
 
 
 # Conclusion
+
+The same tool can be accessed in many different ways through a number of interfaces. Some of the tools can be downloaded to your computer with a GUI, but these interfaces tend to be kind of clunky and unintuitive. It really becomes a matter of personal preference whether you want to access the tool through R or figure out a weird GUI. 
+
 # References
+
+https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?_Interpreting_GSEA_Results
+
