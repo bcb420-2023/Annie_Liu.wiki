@@ -22,8 +22,10 @@ Time Spent:
 
 3. Ran ranked gene list in GSEA gui 
 
-4. Downloaded Enrichment Map from the Cytoscape app store https://apps.cytoscape.org/apps/enrichmentmap#:~:text=This%20App%20is%20part%20of,Enrichment%20Analysis%20(GSEA)%20results.
+4. Downloaded Enrichment Map from the Cytoscape app store https://apps.cytoscape.org/apps/enrichmentmap#:~:text=This%20App%20is%20part%20of,Enrichment%20Analysis%20(GSEA)%20results. Also downloaded cytoscape.
 
+5. Loaded AS_to_ALL with FDR q cutoff of 0.005 and a p-value cutoff of 0.075 while running the enrichment map. These values are considered 
+moderately conservative according to the EM documentation https://enrichmentmap.readthedocs.io/en/latest/Parameters.html#parameters. I picked these values as a starting point 
 
 # Results 
 # Conclusion
