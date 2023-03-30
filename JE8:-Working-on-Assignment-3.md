@@ -22,6 +22,8 @@ Time Spent:
 
 3. Ran ranked gene list in GSEA gui 
 
+4. Downloaded Enrichment Map from the Cytoscape app store https://apps.cytoscape.org/apps/enrichmentmap#:~:text=This%20App%20is%20part%20of,Enrichment%20Analysis%20(GSEA)%20results.
+
 
 # Results 
 # Conclusion
