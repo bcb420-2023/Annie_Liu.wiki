@@ -18,7 +18,9 @@ Time Spent:
   -p 8787:8787 \
   risserlin/bcb420-base-image:latest`
 
-2. Exported the rank gene lists from A2
+2. Exported the rank gene lists from A2. Turns out there is a specific format that the ranked gene list needs to follow or else it just straight up isn't parsed correctly into the GSEA GUI program. I had to make sure that the sep='/t' in the write table function 
+
+3. Ran ranked gene list in GSEA gui 
 
 
 # Results 
