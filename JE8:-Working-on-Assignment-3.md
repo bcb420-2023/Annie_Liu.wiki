@@ -25,11 +25,15 @@ Time Spent:
 4. Downloaded Enrichment Map from the Cytoscape app store https://apps.cytoscape.org/apps/enrichmentmap#:~:text=This%20App%20is%20part%20of,Enrichment%20Analysis%20(GSEA)%20results. Also downloaded cytoscape.
 
 5. Loaded AS_to_ALL with FDR q cutoff of 0.005 and a p-value cutoff of 0.075 while running the enrichment map. These values are considered 
-moderately conservative according to the EM documentation https://enrichmentmap.readthedocs.io/en/latest/Parameters.html#parameters. I picked these values as a starting point 
+moderately conservative according to the EM documentation https://enrichmentmap.readthedocs.io/en/latest/Parameters.html#parameters. I picked these values as a starting point.
+
+6. Annotated with the Cytoscape app Autoannotate. Created a summary network from the clustered graph.
 
 # Results 
 # Conclusion
 # References
+
+Kucera, M., Isserlin, R., Arkhangorodsky, A., & Bader, G. D. (2016). AutoAnnotate: A Cytoscape app for summarizing networks with semantic annotations. F1000Research, 5, 1717. https://doi.org/10.12688/f1000research.9090.1
 
 Merico, D., Isserlin, R., Stueker, O., Emili, A., & Bader, G. D. (2010). Enrichment map: a network-based method for gene-set enrichment visualization and interpretation. PloS one, 5(11), e13984. https://doi.org/10.1371/journal.pone.0013984
 
