@@ -23,3 +23,5 @@ Hi there, thanks for stopping by 👋🏼
 [JE3: Working on my Assignment 1](https://github.com/bcb420-2023/Annie_Liu/wiki/JE3.1:-Working-on-Assignment-1)
 
 [JE5: Working on Assignment 2](https://github.com/bcb420-2023/Annie_Liu/wiki/JE5:-Working-on-Assignment-2)
+
+[JE8: Working on Assignment 3](https://github.com/bcb420-2023/Annie_Liu/wiki/JE8:-Working-on-Assignment-3)
