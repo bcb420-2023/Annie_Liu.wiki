@@ -3,11 +3,11 @@
 
 Started: Mar 23, 2023
 
-Finished: 
+Finished: April 2, 2023
 
 Time Estimated: ~15-20 hours
 
-Time Spent: 
+Time Spent: 13 hours
 
 # Procedure
 
@@ -29,13 +29,49 @@ moderately conservative according to the EM documentation https://enrichmentmap.
 
 6. Annotated with the Cytoscape app Autoannotate. Created a summary network from the clustered graph.
 
-7. Picked the ion zinc homeostasis pathway to look into more closely 
+7. Picked the vpu mediated degradation pathway to look into more closely 
 
-# Results 
+8. Created a STRING graph with logFC and Pvalue annotations.
+
+# Results
+
+A brief summary of the results I got:
+
+**Summarize your enrichment results.**
+In the AS to all comparison ranked list, the top five annotations were associated with ion homeostasis and mitochondrial translation initiation. 
+I find the ion homeostasis factor rather interesting, as I faintly recall regulations of some charged ions being important in the production of mucus 
+in the lungs while a symptom of asthma includes over production of mucus. 
+
+I also looked into the AR to all comparison even though not too many genes were significant or passed correction. The top five annotations revolved 
+around functions in the central dogma, that being protein folding and mRNA transport. 
+
+**How do these results compare to the results from the thresholded analysis in Assignment #2. Compare qualitatively. Is this a straight forward comparison? Why or why not?**
+
+For the AS comparison in the tresholded analysis, the whole list results were very generally described as "regulation of primary metabolic process" whereas for the non-thresholded gene set analysis there is a lot more granularity with the annotations. This may be a semantic quirk based on how 
+specific the databases are, but nonetheless, it's not exactly a one to one comparison. As similar observation is made with the AR comparison as well.
+
+
+There are 457 nodes and 2076 edges in this map under a moderately conserved threshold of p-value < 0.005 and FDR < 0.075 in the raw Enrichment map.
+
+**Annotate your network - what parameters did you use to annotate the network. If you are using the default parameters make sure to list them as well.**
+
+I used the AutoAnnotate app to cluster nodes together by a pathway. I used the default MCL Cluster algorithm with the label column GS_DESCR and 40 for the max number of annotations in order to make the image a bit more readable.
+
+Innate immune response-associated themes and other immune system related themes were present in this analysis which is to be expected in the analysis of an asthma related gene set. There was quite a large and dense node labeled "vpu mediated degradation" which is a novel theme in comparison to our previous analysis.
+
+
 # Conclusion
 # References
-
 Croteau-Chonka, D. C., Chen, Z., Barnes, K. C., Barraza-Villarreal, A., Celedón, J. C., Gauderman, W. J., Gilliland, F. D., Krishnan, J. A., Liu, A. H., London, S. J., Martinez, F. D., Millstein, J., Naureckas, E. T., Nicolae, D. L., White, S. R., Ober, C., Weiss, S. T., & Raby, B. A. (2018). Gene Coexpression Networks in Whole Blood Implicate Multiple Interrelated Molecular Pathways in Obesity in People with Asthma. Obesity (Silver Spring, Md.), 26(12), 1938–1948. https://doi.org/10.1002/oby.22341
+
+Doncheva, N. T., Morris, J. H., Gorodkin, J., & Jensen, L. J. (2019). Cytoscape StringApp: Network Analysis and Visualization of Proteomics Data. Journal of proteome research, 18(2), 623–632. https://doi.org/10.1021/acs.jproteome.8b00702
+
+Isserlin, R. (2023). Lecture 10 - Recap and GSA. Quercus.
+https://q.utoronto.ca/courses/294979/files/24035557?module_item_id=4287874&fd_cookie_set=1
+
+Isserlin, R. (2023). Lecture 11 -Enrichment Map and other Cytoscape Appsother Cytoscape Apps. Quercus. https://q.utoronto.ca/courses/294979/files/24035526?module_item_id=4287888
+
+Isserlin, R. (2023). Lecture 12 -Enrichment Map and other Cytoscape Appsother Cytoscape Apps. Quercus. https://q.utoronto.ca/courses/294979/files/24035559?module_item_id=4287901
 
 Merico, D., Isserlin, R., Stueker, O., Emili, A., & Bader, G. D. (2010). Enrichment map: a network-based method for gene-set enrichment visualization and interpretation. PloS one, 5(11), e13984. https://doi.org/10.1371/journal.pone.0013984
 
