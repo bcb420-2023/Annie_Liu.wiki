@@ -2,7 +2,7 @@ Hi there, thanks for stopping by 👋🏼
 
 # About Me
 * Annie Liu, she/they
-* Specialist in Bioinformatics and Computational Biology, Major in Computer Science, Minor in Physiology
+* Specialist in Bioinformatics and Computational Biology, Major in Computer Science
 * anni.liu@mail.utoronto.ca
 
 # Course Work
