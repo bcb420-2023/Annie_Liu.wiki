@@ -61,6 +61,15 @@ Innate immune response-associated themes and other immune system related themes 
 
 
 # Conclusion
+
+Ran the following to check compilation:
+
+```
+docker run --rm -it -v /Users/annie/Documents/2022\ -\ 2023\ Fall\ Winter/BCB420/Annie_Liu/A2:/home/rstudio/projects  --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A3_Annie_Liu.Rmd',output_file='/home/rstudio/projects/A3_Annie_Liu.html')" > processing_output_filename 
+```
+
+In conclusion with this very last assignment, there are so many methods out there to find gene associations. There is truly a myriad of dimensions through which we can analyze a dataset, and it's incredibly fun. I'm thoroughly impressed of all the methods and tools that have already been developed, and I look forward to seeing what's to come. 
+
 # References
 Croteau-Chonka, D. C., Chen, Z., Barnes, K. C., Barraza-Villarreal, A., Celedón, J. C., Gauderman, W. J., Gilliland, F. D., Krishnan, J. A., Liu, A. H., London, S. J., Martinez, F. D., Millstein, J., Naureckas, E. T., Nicolae, D. L., White, S. R., Ober, C., Weiss, S. T., & Raby, B. A. (2018). Gene Coexpression Networks in Whole Blood Implicate Multiple Interrelated Molecular Pathways in Obesity in People with Asthma. Obesity (Silver Spring, Md.), 26(12), 1938–1948. https://doi.org/10.1002/oby.22341
 
