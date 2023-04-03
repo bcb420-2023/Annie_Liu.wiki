@@ -65,7 +65,7 @@ Innate immune response-associated themes and other immune system related themes 
 Ran the following to check compilation:
 
 ```
-docker run --rm -it -v /Users/annie/Documents/2022\ -\ 2023\ Fall\ Winter/BCB420/Annie_Liu/A2:/home/rstudio/projects  --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A3_Annie_Liu.Rmd',output_file='/home/rstudio/projects/A3_Annie_Liu.html')" > processing_output_filename 
+docker run --rm -it -v /Users/annie/Documents/2022\ -\ 2023\ Fall\ Winter/BCB420/Annie_Liu/:/home/rstudio/projects  --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A3_Annie_Liu.Rmd',output_file='/home/rstudio/projects/A3_Annie_Liu.html')" > processing_output_filename 
 ```
 
 In conclusion with this very last assignment, there are so many methods out there to find gene associations. There is truly a myriad of dimensions through which we can analyze a dataset, and it's incredibly fun. I'm thoroughly impressed of all the methods and tools that have already been developed, and I look forward to seeing what's to come. 
